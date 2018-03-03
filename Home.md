@@ -1,1 +1,1 @@
-* ALSA config
+* [ALSA config]
